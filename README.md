@@ -5,4 +5,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/vikas-sawant-coder/leet-problem/tree/master/0182-duplicate-emails) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/vikas-sawant-coder/leet-problem/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 <!---LeetCode Topics End-->
